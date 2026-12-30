@@ -1,6 +1,6 @@
 # Credit card fraud detection
 
-I used this project to explore a practical fraud-review trade-off: catching more suspicious transactions means reviewing more false alarms.
+This project explores a practical fraud-review trade-off: flagging more suspicious transactions can also mean reviewing more false alarms.
 
 ## Reproducible benchmark
 ```sh
@@ -17,4 +17,4 @@ Stratified 60/20/20 training, validation and test split; training-only preproces
 The default illustrative cost ratio is five units per false negative and one per false positive. Change with `--fn-cost` and `--fp-cost`. Compare scenario cost with an all-negative policy. The costs are illustrative. An operational estimate would need real costs, team capacity and evidence that the intervention works.
 
 ## How the project developed
-My first notebook compared Random Forest, XGBoost, logistic regression and anomaly detection using a [Kaggle dataset](https://www.kaggle.com/datasets/nelgiriyewithana/credit-card-fraud-detection-dataset-2023). The preprocessing and anomaly threshold need revisiting before using those results. I added a separate synthetic benchmark to show how I would evaluate the trade-off with a held-out test split. A live deployment would also need temporal or group validation, fairness review and monitoring.
+The original notebook compared Random Forest, XGBoost, logistic regression and anomaly detection using a [Kaggle dataset](https://www.kaggle.com/datasets/nelgiriyewithana/credit-card-fraud-detection-dataset-2023). The preprocessing and anomaly threshold need revisiting before using those results. A separate synthetic benchmark evaluates the trade-off on a held-out test split. A live deployment would also need temporal or group validation, fairness review and monitoring.
